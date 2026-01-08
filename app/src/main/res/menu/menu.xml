@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/menu_usuarios"
+        android:title="Usuarios" />
+    <item
+        android:id="@+id/menu_equipos"
+        android:title="Equipos" />
+    <item
+        android:id="@+id/menu_calendario"
+        android:title="Calendario" />
+    <item
+        android:id="@+id/menu_clasificacion"
+        android:title="Clasificacion" />
+</menu>
